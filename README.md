@@ -100,3 +100,19 @@ Add recommendations based on the actual findings and business patterns identifie
 ## Conclusion
 
 This project demonstrates how SQL and Power BI can be used to analyse business data, measure sales performance and communicate actionable insights through interactive dashboards.
+
+## Dashboard Preview
+
+### 1. Executive Sales Intelligence
+
+![Executive Sales Intelligence](./executive-sales-intelligence.png)
+
+### 2. Product Performance
+
+![Product Performance](./product-performance.png)
+
+### 3. Customer Performance
+
+![Customer Performance](./customer-performance.png)
+
+
