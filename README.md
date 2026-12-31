@@ -83,23 +83,27 @@ The project includes three analytical dashboard pages:
 2. Product Performance
 3. Customer Performance
 
+
 ## Business Insights
 
-Document the actual findings from the analysis here.
+Based on the sales performance dashboard:
 
-- Revenue performance:
-- Profitability trends:
-- Product performance:
-- Customer contribution:
-- Regional performance:
+- **Revenue Performance:** Generated total revenue of 70.64M across 100K transactions.
+- **Profitability:** Achieved total profit of 25.12M with a profit margin of 35.56%.
+- **Average Order Value:** Recorded an average order value of 706.36.
+- **Business Performance:** Analysed revenue and profitability across monthly trends and geographical regions.
 
 ## Business Recommendations
 
-Add recommendations based on the actual findings and business patterns identified through the analysis.
+- Monitor monthly revenue trends to identify periods of business growth and decline.
+- Evaluate regional profitability to identify high-performing and underperforming markets.
+- Analyse product-level profitability to support pricing and inventory decisions.
+- Monitor customer purchasing behaviour to identify opportunities for improving customer value.
 
 ## Conclusion
 
-This project demonstrates how SQL and Power BI can be used to analyse business data, measure sales performance and communicate actionable insights through interactive dashboards.
+This project demonstrates the application of SQL and Power BI to transform transactional sales data into meaningful business insights and support data-driven decision-making.
+
 
 ## Dashboard Preview
 
